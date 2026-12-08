@@ -8,7 +8,7 @@ I cofounded Swarm, which was acquired by Integral Ad Science, managed engineerin
 
 ## Engineering leadership and background
 
-- **Startup founder and acquisition:** CTO and cofounder of Swarm, acquired by Integral Ad Science; Y Combinator Fellow, Winter 2016. Built a real-time bot-detection system capable of handling 10,000 requests/second.
+- **Startup founder and acquisition:** CTO and cofounder of Swarm, a cybersecurity startup acquired by Integral Ad Science; Y Combinator Fellow, Winter 2016. My role spanned engineering, product development, sales, and marketing. Built a real-time bot-detection system capable of handling 10,000 requests/second.
 - **Team leadership:** Managed a ten-person data-processing infrastructure team at IAS and three backend engineers at The AI Foundation. Led a project to migrate part of IAS’s real-time ad-classification pipeline to AWS. At The AI Foundation, built infrastructure for digital twins and contributed to their internal measurement and evaluation system.
 - **Twitter:** Senior software engineer; led engineering and project delivery for the NFL experience and served as technical lead for the World Cup web experience. One of three original typeahead.js authors, with 16K+ GitHub stars; the [authorship record](https://github.com/twitter/typeahead.js#authors) links to my earlier account, [@vskarich](https://github.com/vskarich).
 - **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (self-paced AI agents). Prepare concept and assignment presentations, hold office hours, and help learners resolve technical questions.
@@ -19,6 +19,7 @@ I cofounded Swarm, which was acquired by Integral Ad Science, managed engineerin
 - **Functional programming:** Scala and functional approaches to software design.
 - **Clean code and maintainability:** Readable, modular code, clear interfaces, and testable components that are straightforward to debug and extend.
 - **Real-time data processing:** Stream-processing pipelines, event ingestion, bot detection, and operational monitoring.
+- **AWS infrastructure:** Extensive hands-on experience building and operating production infrastructure for real-time data processing, storage, monitoring, and alerts, including AWS Kinesis and S3.
 - **Full-stack development:** Front-end JavaScript and browser interfaces, backend services, APIs, and data infrastructure.
 - **Core languages:** Python, Scala, and JavaScript/Node.js.
 - **Machine learning:** PyTorch for machine-learning experimentation.
@@ -54,6 +55,6 @@ I also tested code-repair interventions using SWE-bench and Docker in preliminar
 
 These public repositories include research prototypes; the paper links above describe the published studies and their scope.
 
-**Additional tools:** Java, Bash, Linux, Git, Docker, pytest, AWS, Redis, and Cassandra.
+**Additional tools:** Java, Bash, Linux, Git, Docker, pytest, Redis, and Cassandra.
 
 I’m interested in research engineering and short-term projects involving coding-agent evaluation, debugging, and reliable agent workflows.
