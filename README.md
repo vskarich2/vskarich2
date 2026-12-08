@@ -1,15 +1,15 @@
 # Veljko Skarich
 
-Software engineer, manager and former startup founder/CTO. Currently I'm an independent AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
+Software engineer, engineering manager, and startup cofounder/former CTO. I’m currently an independent AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
 
-I cofounded Swarm (YC Fellowship W2016, acquired by IAS). I've managed engineering teams, and served as an engineering and technical lead on Twitter’s live sporting event experiences and now I build experiments and infrastructure for evaluating coding agents.
+I cofounded Swarm (YC Fellowship W2016, acquired by Integral Ad Science). I’ve managed engineering teams and served as an engineering and technical lead on Twitter’s live sporting event experiences. Today, I build experiments and infrastructure for evaluating coding agents.
 
 [Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Earlier GitHub account](https://github.com/vskarich)
 
 ## Engineering leadership and background
 
-- **Startup founder:** CTO and cofounder of Swarm, a cybersecurity startup focused on detecting browser-based ad fraud. I owned the entire engineering stack, and my role also spanned product development, sales, and marketing. Built a real-time bot-detection system capable of handling 10,000 requests/second.
-- **Team leadership:** Managed a ten-person data-processing infrastructure team at IAS focused on migrating part of IAS’s real-time ad-classification pipeline to AWS. Served as Director of Engineering at The AI Foundation where I led an effort to build internal infrastructure for digital twins and contributed to their evaluation system.
+- **Startup founder:** CTO and cofounder of Swarm, a cybersecurity startup focused on detecting browser-based ad fraud. I owned the entire engineering stack, and my role also spanned product development, sales, and marketing. I built a real-time bot-detection system capable of handling 10,000 requests/second.
+- **Team leadership:** Managed a ten-person data-processing infrastructure team at IAS and led a project to migrate part of its real-time ad-classification pipeline to AWS. Served as Director of Engineering at The AI Foundation, managing three backend engineers and leading the development of internal infrastructure for digital twins. Contributed to the internal measurement and evaluation system.
 - **Twitter:** Senior software engineer; engineering and project lead for the NFL experience and technical lead for the World Cup web experience. Contributed to Twitter’s Ruby-to-Scala web migration. One of three original typeahead.js authors, with 16K+ GitHub stars; the [authorship record](https://github.com/twitter/typeahead.js#authors) links to my earlier account, [@vskarich](https://github.com/vskarich).
 - **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (self-paced AI agents). Prepare concept and assignment presentations, hold office hours, and help learners resolve technical questions.
 - **Stanford graduate coursework:** Ten graduate courses in AI, statistics, and mathematics through non-degree study, 2023–present.
