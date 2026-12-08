@@ -22,6 +22,8 @@ I also tested code-repair interventions using SWE-bench and Docker in preliminar
 
 **Coauthor** of [multi-agent trading research](https://arxiv.org/abs/2609.29701), Who Verifies the Agents? workshop, NeurIPS 2026. I built the financial-data pipeline and designed debate rules requiring evidence citations and explicit justification for accepting or rebutting critiques.
 
+[Collaborative research repository](https://github.com/TheClassicTechno/cs372research)
+
 I developed a Jensen–Shannon divergence intervention against premature agent convergence. In 35 simulated scenarios with two agents, it improved Sharpe by 0.14 (p = 0.028) and Sortino by 0.25 (p = 0.026).
 
 ### CausalT5K
@@ -39,6 +41,7 @@ I developed a Jensen–Shannon divergence intervention against premature agent c
 ## Public code
 
 - [LLM code-generation and reasoning experiments](https://github.com/vskarich2/llm-code-gen-reasoning-research) — Python experiment pipelines, prompt compilation, execution, and evaluation. See the [repository map](https://github.com/vskarich2/llm-code-gen-reasoning-research/blob/main/REPO_MAP.md) for orientation.
+- [Multi-agent trading research](https://github.com/TheClassicTechno/cs372research) — the collaborative CS372 research project, with a runnable debate demo.
 - [Agent debate](https://github.com/vskarich2/agent-debate) — an early multi-agent debate prototype.
 - [Research website](https://github.com/vskarich2/vskarich2.github.io) — papers and project links.
 
