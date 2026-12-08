@@ -1,10 +1,18 @@
 # Veljko Skarich
 
-Software engineer and AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
+Software engineer, former startup CTO, and AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
 
-Former Twitter engineer and one of the three original authors of [typeahead.js](https://github.com/twitter/typeahead.js#authors). I now build experiments and infrastructure for evaluating coding agents.
+I cofounded Swarm, which was acquired by Integral Ad Science, managed engineering teams, and led product delivery at Twitter. I now build experiments and infrastructure for evaluating coding agents.
 
 [Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Earlier GitHub account](https://github.com/vskarich)
+
+## Engineering leadership and background
+
+- **Startup founder and acquisition:** CTO and cofounder of Swarm, acquired by Integral Ad Science; Y Combinator Fellow, Winter 2016. Built a real-time bot-detection system capable of handling 10,000 requests/second.
+- **Team leadership:** Managed a ten-person data-processing infrastructure team at IAS and three backend engineers at The AI Foundation. Led a project to migrate part of IAS’s real-time ad-classification pipeline to AWS. At The AI Foundation, built infrastructure for digital twins and contributed to their internal measurement and evaluation system.
+- **Twitter:** Senior software engineer; led engineering and project delivery for the NFL experience and served as technical lead for the World Cup web experience. One of three original typeahead.js authors, with 16K+ GitHub stars; the [authorship record](https://github.com/twitter/typeahead.js#authors) links to my earlier account, [@vskarich](https://github.com/vskarich).
+- **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (self-paced AI agents). Prepare concept and assignment presentations, hold office hours, and help learners resolve technical questions.
+- **Stanford graduate coursework:** Ten graduate courses in AI, statistics, and mathematics through non-degree study, 2023–present.
 
 ## Research
 
@@ -28,15 +36,6 @@ I also tested code-repair interventions using SWE-bench and Docker in preliminar
 ### CausalT5K
 
 **Acknowledged benchmark contributor** to [CausalT5K](https://github.com/eyuchang/CausalT5kBench), KDD 2026. I contributed environment-domain cases across Pearl’s causal hierarchy: association, intervention, and counterfactual reasoning. Contribution credited in the paper: 259 generated and 254 validated cases.
-
-## Engineering background
-
-- **Twitter:** Senior software engineer and one of the three original authors of [typeahead.js](https://github.com/twitter/typeahead.js#authors), the JavaScript autocomplete library with 16K+ stars. The authorship record links to my earlier account, [@vskarich](https://github.com/vskarich). Led the NFL experience and the World Cup web experience.
-- **Swarm → Integral Ad Science:** Cofounded Swarm, acquired by IAS. Built a real-time bot-detection system capable of handling 10,000 requests/second; later managed a ten-person data-processing infrastructure team at IAS and led a project to migrate part of the real-time ad-classification pipeline to AWS.
-- **The AI Foundation:** Managed three backend engineers building infrastructure for digital twins and contributed to their internal measurement and evaluation system.
-- **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (AI agents).
-- **Stanford graduate coursework:** Ten courses in AI, statistics, and mathematics through non-degree study, 2023–present.
-- **Y Combinator:** Winter 2016 Fellow.
 
 ## Public code
 
