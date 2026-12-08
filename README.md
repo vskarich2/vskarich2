@@ -2,7 +2,7 @@
 
 Software engineer, former startup CTO, and AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
 
-I cofounded Swarm, which was acquired by Integral Ad Science, managed engineering teams, and led product delivery at Twitter. I now build experiments and infrastructure for evaluating coding agents.
+I cofounded Swarm, which was acquired by Integral Ad Science, managed engineering teams, and served as an engineering and technical lead on Twitter’s NFL and World Cup experiences. I now build experiments and infrastructure for evaluating coding agents.
 
 [Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Earlier GitHub account](https://github.com/vskarich)
 
@@ -10,7 +10,7 @@ I cofounded Swarm, which was acquired by Integral Ad Science, managed engineerin
 
 - **Startup founder and acquisition:** CTO and cofounder of Swarm, a cybersecurity startup acquired by Integral Ad Science; Y Combinator Fellow, Winter 2016. My role spanned engineering, product development, sales, and marketing. Built a real-time bot-detection system capable of handling 10,000 requests/second.
 - **Team leadership:** Managed a ten-person data-processing infrastructure team at IAS and three backend engineers at The AI Foundation. Led a project to migrate part of IAS’s real-time ad-classification pipeline to AWS. At The AI Foundation, built infrastructure for digital twins and contributed to their internal measurement and evaluation system.
-- **Twitter:** Senior software engineer; led engineering and project delivery for the NFL experience and served as technical lead for the World Cup web experience. One of three original typeahead.js authors, with 16K+ GitHub stars; the [authorship record](https://github.com/twitter/typeahead.js#authors) links to my earlier account, [@vskarich](https://github.com/vskarich).
+- **Twitter:** Senior software engineer; engineering and project lead for the NFL experience and technical lead for the World Cup web experience. Contributed to Twitter’s Ruby-to-Scala web migration. One of three original typeahead.js authors, with 16K+ GitHub stars; the [authorship record](https://github.com/twitter/typeahead.js#authors) links to my earlier account, [@vskarich](https://github.com/vskarich).
 - **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (self-paced AI agents). Prepare concept and assignment presentations, hold office hours, and help learners resolve technical questions.
 - **Stanford graduate coursework:** Ten graduate courses in AI, statistics, and mathematics through non-degree study, 2023–present.
 
