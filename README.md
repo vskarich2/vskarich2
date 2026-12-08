@@ -1,8 +1,8 @@
 # Veljko Skarich
 
-Software engineer, former startup CTO, and AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
+Software engineer, manager and former startup founder/CTO. Currently I'm an independent AI researcher focused on **coding-agent evaluation, reproducible failure analysis, and agent orchestration**.
 
-I cofounded Swarm, which was acquired by Integral Ad Science, managed engineering teams, and served as an engineering and technical lead on Twitter’s NFL and World Cup experiences. I now build experiments and infrastructure for evaluating coding agents.
+I cofounded Swarm (YC Fellowship W2015), which was acquired by Integral Ad Science. I've managed engineering teams, and served as an engineering and technical lead on Twitter’s live sporting event experiences and now I build experiments and infrastructure for evaluating coding agents.
 
 [Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Earlier GitHub account](https://github.com/vskarich)
 
