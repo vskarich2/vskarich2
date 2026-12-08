@@ -14,6 +14,15 @@ I cofounded Swarm, which was acquired by Integral Ad Science, managed engineerin
 - **Stanford Online:** Facilitate XCS234 (Reinforcement Learning), XCS231n (Computer Vision), and XA329A (self-paced AI agents). Prepare concept and assignment presentations, hold office hours, and help learners resolve technical questions.
 - **Stanford graduate coursework:** Ten graduate courses in AI, statistics, and mathematics through non-degree study, 2023–present.
 
+## Software engineering strengths
+
+- **Functional programming:** Scala and functional approaches to software design.
+- **Clean code and maintainability:** Readable, modular code, clear interfaces, and testable components that are straightforward to debug and extend.
+- **Real-time data processing:** Stream-processing pipelines, event ingestion, bot detection, and operational monitoring.
+- **Full-stack development:** Front-end JavaScript and browser interfaces, backend services, APIs, and data infrastructure.
+- **Core languages:** Python, Scala, and JavaScript/Node.js.
+- **Machine learning:** PyTorch for machine-learning experimentation.
+
 ## Research
 
 ### Poison Valleys
@@ -45,6 +54,6 @@ I also tested code-repair interventions using SWE-bench and Docker in preliminar
 
 These public repositories include research prototypes; the paper links above describe the published studies and their scope.
 
-**Tools:** Python, JavaScript/Node.js, Scala, Java, Bash, Linux, Git, Docker, pytest, AWS, Redis, and Cassandra.
+**Additional tools:** Java, Bash, Linux, Git, Docker, pytest, AWS, Redis, and Cassandra.
 
 I’m interested in research engineering and short-term projects involving coding-agent evaluation, debugging, and reliable agent workflows.
