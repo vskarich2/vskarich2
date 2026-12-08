@@ -4,7 +4,7 @@ Software engineer, engineering manager, and startup cofounder/former CTO. I’m 
 
 I cofounded Swarm (YC Fellowship W2016, acquired by Integral Ad Science). I’ve managed engineering teams and served as an engineering and technical lead on Twitter’s live sporting event experiences. Today, I build experiments and infrastructure for evaluating coding agents.
 
-[Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Earlier GitHub account](https://github.com/vskarich)
+[Research website](https://vskarich2.github.io/) · [LinkedIn](https://www.linkedin.com/in/veljko-skarich-58a39927/) · [Previous GitHub account](https://github.com/vskarich)
 
 ## Engineering leadership and background
 
